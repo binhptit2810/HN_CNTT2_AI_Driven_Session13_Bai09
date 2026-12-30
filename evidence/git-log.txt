@@ -1,0 +1,46 @@
+﻿commit 01a7521b003d27291d806ba4132d7373dae03585
+Author: Your Name <you@example.com>
+Date:   Wed Dec 30 09:05:10 2026 +0700
+
+    refactor: extract booking routes to server/bookings.js
+
+ server/bookings.js | 231 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ server/index.js    | 205 +----------------------------------------------
+ 2 files changed, 234 insertions(+), 202 deletions(-)
+
+commit 8cba603357592b1e0407cfebd12a58f62514e322
+Author: Your Name <you@example.com>
+Date:   Wed Dec 30 09:04:50 2026 +0700
+
+    test: add characterization tests for booking API
+
+ tests/characterization.api.test.js | 153 +++++++++++++++++++++++++++++++++++++
+ 1 file changed, 153 insertions(+)
+
+commit 6bb41a533fe5263332ca683571e02943b65497ce
+Author: Your Name <you@example.com>
+Date:   Wed Dec 30 09:04:02 2026 +0700
+
+    chore: starting point
+
+ .gitignore                |    3 +
+ AGENTS.md                 |   14 +
+ index.html                |   12 +
+ package-lock.json         | 1792 +++++++++++++++++++++++++++++++++++++++++++++
+ package.json              |   23 +
+ server/db.js              |   31 +
+ server/index.js           |  301 ++++++++
+ src/App.jsx               |   51 ++
+ src/BookingForm.jsx       |  243 ++++++
+ src/DateField.jsx         |   31 +
+ src/MyBookingsView.jsx    |  160 ++++
+ src/RoomsView.jsx         |   88 +++
+ src/date.js               |   50 ++
+ src/main.jsx              |    5 +
+ src/styles.css            |  428 +++++++++++
+ tests/booking.api.test.js |  625 ++++++++++++++++
+ tests/date.test.js        |   60 ++
+ tests/safety.api.test.js  |   59 ++
+ tests/server-helper.js    |   56 ++
+ vite.config.js            |    4 +
+ 20 files changed, 4036 insertions(+)

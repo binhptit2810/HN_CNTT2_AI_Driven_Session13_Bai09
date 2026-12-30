@@ -1,0 +1,4 @@
+﻿ server/bookings.js                 | 231 +++++++++++++++++++++++++++++++++++++
+ server/index.js                    | 205 +-------------------------------
+ tests/characterization.api.test.js | 153 ++++++++++++++++++++++++
+ 3 files changed, 387 insertions(+), 202 deletions(-)

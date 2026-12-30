@@ -1,0 +1,12 @@
+Web UI Verification (http://localhost:5190, API http://localhost:5191)
+Date: 2026-12-30
+
+1. Single Booking & Single Cancel:
+   - Created booking "Test đặt đơn" in "Phòng Sen" -> UI showed "Đã đặt phòng".
+   - Opened "Lịch của tôi" -> "Test đặt đơn" appeared with status "Đã đặt".
+   - Clicked "Hủy lịch" -> Confirmed in modal "Xác nhận hủy lịch" ("Xác nhận hủy") -> Status changed to "Đã hủy".
+
+2. Recurring Series Booking & Series Cancel:
+   - Created 3-week recurring booking "Test chuỗi lặp" in "Phòng Trúc" -> UI showed "Đã đặt 3 buổi hằng tuần".
+   - Opened "Lịch của tôi" -> 3 occurrences appeared with badge "Lặp hằng tuần" and status "Đã đặt".
+   - Clicked "Hủy lịch" on first occurrence -> Selected "Hủy các buổi còn lại" -> All 3 occurrences changed to "Đã hủy".
